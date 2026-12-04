@@ -4,7 +4,7 @@
 --- PREFIX: lotm
 --- MOD_AUTHOR: [hemaallaqany]
 --- MOD_DESCRIPTION: Lord of Mysteries tarot cards
---- VERSION: 1.0.0
+--- VERSION: 1.0.1
 --- DEPENDENCIES: [malverk]
 
 
