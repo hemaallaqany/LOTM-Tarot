@@ -8,16 +8,16 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Copy the fixed files from the v1.0.1 release
+      - name: Remove stray copies and re-sync from the release
         run: |
+          rm -f assets/2x/3-lotm_tarots.png assets/1x/4-lotm_tarots.png
           curl -sSL -o /tmp/m.zip https://github.com/hemaallaqany/LOTM-Tarot/releases/download/v1.0.1/LOTM-Tarot-1.0.1.zip
           unzip -oq /tmp/m.zip -d /tmp/m
           cp /tmp/m/LOTM-Tarot-1.0.1/assets/2x/lotm_tarots.png assets/2x/lotm_tarots.png
           cp /tmp/m/LOTM-Tarot-1.0.1/assets/1x/lotm_tarots.png assets/1x/lotm_tarots.png
           cp /tmp/m/LOTM-Tarot-1.0.1/main.lua main.lua
-          rm -f 3-lotm_tarots.png 4-lotm_tarots.png 5-main.lua
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
-          git diff --staged --quiet || git commit -m "Sync 1.0.1 assets from the v1.0.1 release"
+          git diff --staged --quiet || git commit -m "Remove stray copies left by the web upload"
           git push
