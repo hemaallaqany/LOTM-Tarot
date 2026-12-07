@@ -1,29 +1,23 @@
 # Lord of the Mysteries Tarot Cards
 
-<img width="572" height="263" alt="Screenshot 2026-12-04 181315" src="https://github.com/user-attachments/assets/0dfbe8a2-4b0c-4aff-8174-1d07ee9e4937" />
-<img width="572" height="257" alt="Screenshot 2026-12-04 181332" src="https://github.com/user-attachments/assets/9deab592-039c-4cb6-b30d-6483866ccdb9" />
+A Balatro texture pack that replaces the 22 Tarot cards (The Fool to The World) with the Major Arcana art from the Lord of the Mysteries (诡秘之主) tarot set.
 
-
-A Balatro mod that replaces the 22 Tarot cards with the Lord of the Mysteries (Lord of the Mysteries / 诡秘之主) Major Arcana.
-Requires [Malverk](https://github.com/Eremel/Malverk).
-
-This is a re-skin of the *Binding of Isaac Tarot* mod by Zamos (v1.0.0). The mod structure, code, and the Isaac artwork for the
-Planet and Spectral cards are unchanged; only the 22 Tarot slots now use the Lord of the Mysteries cards.
-
-## What changed vs. the original
-
-- The 22 Tarot slots (The Fool to The World) now show the Lord of the Mysteries Major Arcana.
-- Card art keeps its original proportions: scaled to the height of the card slot and centred, no stretching and no cropping.
+Standalone: it needs only [Steamodded](https://github.com/Steamodded/smods) and [Malverk](https://github.com/Eremel/Malverk). The mod defines its own texture and its own texture pack, ships its own sprite sheet, and does not require, load, or modify any other texture pack. No other mod's files or artwork are included.
 
 ## Install
 
 1. Install Steamodded and Malverk.
-2. Unzip `LOTM-Tarot-1.0` into `%AppData%/Balatro/Mods/` (Windows) or `~/Library/Application Support/Balatro/Mods/` (macOS).
-3. In game: Options > Mods > Malverk texture packs, pick "Lord of the Mysteries Tarot".
+2. Put the `LOTM-Tarot` folder in `%AppData%/Balatro/Mods/` (Windows) or `~/Library/Application Support/Balatro/Mods/` (macOS).
+3. In game: Options > Mods > Malverk > Textures, pick "Lord of the Mysteries Tarot".
 
-Do not enable this and the original Binding of Isaac Tarot mod at the same time.
+If an older LOTM-Tarot build is already installed, delete that folder first. Both builds use the same mod ID and cannot be loaded at the same time.
+
+## What it changes
+
+Only the 22 Tarot cards. Planet, Spectral and every other card keep their base game art.
 
 ## Credits
 
-- Mod code: Zamos (Binding of Isaac Tarot, GPL-3.0).
-- Lord of Mysteries Major Arcana art: Tencent Video tarot card set (Lord of Mysteries), via the Lord of Mysteries Wiki.
+- Mod author: hemaallaqany
+- Major Arcana art: Tencent Video's Lord of the Mysteries tarot set, via the Lord of the Mysteries Wiki.
+- The pack uses the same simple Malverk API pattern as Zamos's Binding of Isaac Tarot (GPL-3.0), which is where this project started. No code or artwork from that mod is included in this build.
