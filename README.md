@@ -1,5 +1,8 @@
 # Lord of the Mysteries Tarot Cards
 
+<img width="572" height="263" alt="Screenshot 2026-12-04 181315" src="https://github.com/user-attachments/assets/0dfbe8a2-4b0c-4aff-8174-1d07ee9e4937" />
+<img width="572" height="257" alt="Screenshot 2026-12-04 181332" src="https://github.com/user-attachments/assets/9deab592-039c-4cb6-b30d-6483866ccdb9" />
+
 A Balatro texture pack that replaces the 22 Tarot cards (The Fool to The World) with the Major Arcana art from the Lord of the Mysteries (诡秘之主) tarot set.
 
 Standalone: it needs only [Steamodded](https://github.com/Steamodded/smods) and [Malverk](https://github.com/Eremel/Malverk). The mod defines its own texture and its own texture pack, ships its own sprite sheet, and does not require, load, or modify any other texture pack. No other mod's files or artwork are included.
